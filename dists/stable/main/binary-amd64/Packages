@@ -19,16 +19,16 @@ Description: Usage limits and reset times across all your AI provider accounts
  headroom.
 
 Package: claudear
-Version: 0.57.9-1
+Version: 0.57.10-1
 Architecture: amd64
 Maintainer: Claudear Contributors
-Installed-Size: 98365
+Installed-Size: 98358
 Depends: libc6 (>= 2.39), libgomp1 (>= 6), libstdc++6 (>= 13)
-Filename: pool/main/claudear_0.57.9-1_amd64.deb
-Size: 22936084
-MD5sum: 953c9ef037c4abe7404c6ceddecda9db
-SHA1: 57c82471c5469b0c2416c613e8f4aa9b21245ad8
-SHA256: fc7be0bc7bb27805b7963ece775ff0e8590b99853549799cd944fbe4fc91e975
+Filename: pool/main/claudear_0.57.10-1_amd64.deb
+Size: 22938156
+MD5sum: bc433d1f6500c848de41c32b5e274412
+SHA1: e658d9f88e973609d5d258a4962bf846223c6a51
+SHA256: b43e585d4aac471b500dafe2be5269e4eff62f368ca06e0be83a9c8e767869be
 Section: utils
 Priority: optional
 Description: [generated from Rust crate claudear]
